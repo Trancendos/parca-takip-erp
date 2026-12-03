@@ -2,7 +2,7 @@
 #   pyinstaller desktop/parca_takip.spec --noconfirm
 from pathlib import Path
 
-from PyInstaller.utils.hooks import collect_submodules
+from PyInstaller.utils.hooks import collect_data_files, collect_submodules
 
 ROOT = Path(SPECPATH).parent
 BACKEND = ROOT / "backend"
@@ -20,6 +20,8 @@ a = Analysis(
         (str(BACKEND / "app" / "locales"), "app/locales"),
         (str(BACKEND / "app" / "assets"), "app/assets"),
         (str(BACKEND / "app" / "core" / "bomxl" / "fasteners.json"), "app/core/bomxl"),
+        # python-docx opens its default.docx and header/footer templates at run time
+        *collect_data_files("docx"),
         (str(ROOT / "desktop" / "setup.html"), "."),
         # "Sunucuma kur" uploads the backend source and this script to a Linux server
         (str(ROOT / "desktop" / "server_install.sh"), "."),

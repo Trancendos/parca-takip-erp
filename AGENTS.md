@@ -133,6 +133,19 @@ Read this file first. Do not re-scan the whole project.
   the workbook goes through `gridexport._save`, so the download is `GET /export/grid/{id}`. The workbook stays Turkish like the
   tracking workbook. Page `pages/BomExcel.tsx`, routes `/bom-excel` and `/p/:pid/bom-excel` (module parts). The desktop spec
   bundles `fasteners.json`.
+- Dokümantasyon (module `docs`, router `api/documents.py`, prefix `/documents` because `/api/docs` is the API reference):
+  documents written in the ERP and exported as .docx. `core/docgen/` = `ooxml.py`, `covers.py`, `profile.py`, `builder.py`
+  copied from montaj_editor `app/docgen` (keep in step) plus ERP-only `blocks.py` (content model, HTML allowlist cleaner,
+  numbering, unit letters, row labels, templates `TEMPLATES`) and `render.py` (blocks -> docx; adds the "Montaj (Times)"
+  profile and the "Onay Tablolu" cover). Content = `{"blocks": [...]}` (heading/text/box/table/figure/parts + generated
+  toc/figures/revisions/unit_order/missing/page_break). Labels (A7) and figure numbers are never stored: balloons keep the
+  parts-row id and every view computes the label, so moving units/rows renumbers pictures. `core/balloon/` = montaj_editor
+  `layout.py` with a Pillow `OccMap` (no NumPy/OpenCV) and `draw.py` (style, occupancy, Pillow drawing with DejaVu).
+  Pictures (`DocImage`) live in `doc_dir/<doc id>`; uploads classify by GorselAktar `manifest.tsv` or file name vs the
+  approved BOM. `POST /documents/{id}/units` returns a unit section from the BOM (direct children, same fasteners merged,
+  names from `PartName`). Saves use the `edit_rev` guard and are in `sync.SKIP_PATHS` (autosave). Templates hold headings
+  only, never sample text. Pages `pages/Documents.tsx`, `pages/DocEditor.tsx`, `components/docs/*` (RichText uses
+  execCommand; the server cleans the HTML). python-docx is bundled via `collect_data_files("docx")` in the desktop spec.
 - QR backs: `services/assembly_marks.py` holds the `/q/` codes (`P<project>-<part>`, `A<plan>-<part>`, `S<plan>-<item>-<step>`).
   `POST /scan/mark` is only a preview; `POST /scan/mark/apply` books. `assembly_scans` (migration 0015) stops a second read from adding
   a plan's quantity again, because an earlier plan may have taken the parts. `assembly_pdf.build` keeps fronts on odd pages with

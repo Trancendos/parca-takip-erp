@@ -813,5 +813,16 @@
 "Projenin onaylı BOM dosyası bulunamadı: {0}": "No se encontró el archivo BOM aprobado del proyecto: {0}",
 "En fazla {0} dosya yüklenebilir.": "Se pueden subir como máximo {0} archivos.",
 "Desteklenmeyen dosya türü: {0}": "Tipo de archivo no admitido: {0}",
-"BOM dosyası seçilmedi.": "No se seleccionó ningún archivo BOM."
+"BOM dosyası seçilmedi.": "No se seleccionó ningún archivo BOM.",
+"BOM'da bu montaj yok: {0}": "Este montaje no está en la BOM: {0}",
+"Bilinmeyen görsel türü: {0}": "Tipo de imagen desconocido: {0}",
+"Bilinmeyen şablon: {0}": "Plantilla desconocida: {0}",
+"Bir dokümanda en fazla {0} görsel olabilir.": "Un documento puede tener como máximo {0} imágenes.",
+"Doküman bulunamadı": "Documento no encontrado",
+"Dokümana proje bağlı değil; birim eklemek için önce bir proje seçin.": "El documento no tiene proyecto vinculado; seleccione primero un proyecto para añadir unidades.",
+"Dokümantasyon (doküman, balon, Word)": "Documentación (documento, globo, Word)",
+"Geçersiz balon listesi": "Lista de globos no válida",
+"Görsel bulunamadı": "Imagen no encontrada",
+"{0}: resim açılamadı": "{0}: no se pudo abrir la imagen",
+"{0}: yalnızca resim dosyası yüklenebilir (PNG, JPG, WEBP, BMP, TIFF)": "{0}: solo se pueden subir archivos de imagen (PNG, JPG, WEBP, BMP, TIFF)"
 }

@@ -79,6 +79,7 @@ shows step by step what to do on the server and on the computer. The **Test conn
 | Area | Features |
 |---|---|
 | **Engineering** | Project and BOM versions, product tree building, Excel-like table, advanced filters, bulk status changes, version comparison, part and fastener tracking, technical drawings, control list |
+| **Documentation** | Assembly documents, maintenance instructions, test procedures and manuals from ready-made templates; cover designs, revision history, contents and figure lists; unit sections and parts tables from the BOM; balloon editor for assembly pictures; Word (.docx) export |
 | **Production** | Assembly sheets and readiness, requirements analysis, work orders, operations and material consumption, stock cards and movements, barcodes and QR codes, automatic order suggestions, project costs |
 | **Commercial** | Purchasing, supplier performance, contacts, quotes, sales orders, partial shipments and returns, invoices, collections and payments, TCMB exchange rates |
 | **Team** | Staff cards, time entries, attendance tracking and correction requests, leave and sick notes, splitting attendance hours across jobs, chat, sharing by email |

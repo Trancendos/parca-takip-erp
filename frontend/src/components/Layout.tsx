@@ -1,6 +1,6 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import {
-  Boxes, Calculator, ClipboardCheck, Clock, Contact, Factory, FileSpreadsheet, FileText, FolderKanban, GitCompare, House, IdCard, Layers,
+  BookOpen, Boxes, Calculator, ClipboardCheck, Clock, Contact, Factory, FileSpreadsheet, FileText, FolderKanban, GitCompare, House, IdCard, Layers,
   ListChecks, ListTree, LogOut, Menu, MessageCircle, Moon, Network, RefreshCw, ScanLine, Server, Settings, ShoppingCart, Sun, TrendingUp, Timer, Wallet, Wrench, type LucideIcon,
   X,
 } from "lucide-react";
@@ -45,6 +45,9 @@ const GROUPS: Group[] = [
       { to: "/projects", label: tx("Projeler"), icon: FolderKanban, module: "projects" },
       { to: "/bom-excel", label: tx("BOM → Excel"), icon: FileSpreadsheet, module: "parts" },
     ] },
+  { title: tx("Dokümantasyon"), items: [
+      { to: "/documents", label: tx("Dokümanlar"), icon: BookOpen, module: "docs" },
+    ] },
   {
     title: tx("Planlama ve üretim"), items: [
       { to: "/purchasing", label: tx("Satın alma"), icon: ShoppingCart, module: "purchasing" },
@@ -78,6 +81,7 @@ const PROJECT_ITEMS: Item[] = [
   { to: "/tree", label: tx("Ürün ağacı"), icon: Network, module: "projects" },
   { to: "/bom", label: tx("BOM sürümleri"), icon: GitCompare, module: "projects" },
   { to: "/bom-excel", label: tx("BOM → Excel"), icon: FileSpreadsheet, module: "parts" },
+  { to: "/documents", label: tx("Dokümanlar"), icon: BookOpen, module: "docs" },
   { to: "/drawings", label: tx("Teknik resimler"), icon: FileText, module: "drawings" },
   { to: "/control", label: tx("Kontrol listesi"), icon: ClipboardCheck, module: "control" },
   { to: "/assembly", label: tx("Montaj föyleri"), icon: ListChecks, module: "assembly" },

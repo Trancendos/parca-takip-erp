@@ -9,7 +9,7 @@ export type Level = "none" | "view" | "edit";
 /** Permission modules (backend/app/permissions.py MODULES). */
 export type Module =
   | "projects" | "parts" | "fasteners" | "drawings" | "control" | "assembly" | "planning" | "purchasing"
-  | "workorders" | "stock" | "hr" | "attendance" | "contacts" | "sales" | "finance" | "chat" | "mail" | "admin";
+  | "workorders" | "stock" | "hr" | "attendance" | "contacts" | "sales" | "finance" | "chat" | "mail" | "admin" | "docs";
 const RANK: Record<Level, number> = { none: 0, view: 1, edit: 2 };
 
 export interface User {

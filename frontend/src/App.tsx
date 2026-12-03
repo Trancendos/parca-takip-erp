@@ -30,6 +30,8 @@ const MyCard = lazy(() => import("./pages/MyCard"));
 const Attendance = lazy(() => import("./pages/Attendance"));
 const Chat = lazy(() => import("./pages/Chat"));
 const BomExcel = lazy(() => import("./pages/BomExcel"));
+const Documents = lazy(() => import("./pages/Documents"));
+const DocEditor = lazy(() => import("./pages/DocEditor"));
 
 function RequireAuth({ children, module }: { children: ReactNode; module?: Module }) {
   const { user, ready, can } = useAuth();
@@ -61,6 +63,7 @@ export default function App() {
           <Route path="tree" element={<M m="projects"><BomTree /></M>} />
           <Route path="bom" element={<M m="projects"><BomVersions /></M>} />
           <Route path="bom-excel" element={<M m="parts"><BomExcel /></M>} />
+          <Route path="documents" element={<M m="docs"><Documents /></M>} />
           <Route path="drawings" element={<M m="drawings"><Drawings /></M>} />
           <Route path="control" element={<M m="control"><Control /></M>} />
           <Route path="assembly" element={<M m="assembly"><Assembly /></M>} />
@@ -73,6 +76,8 @@ export default function App() {
         <Route path="work-orders" element={<M m="workorders"><WorkOrders /></M>} />
         <Route path="stock" element={<M m="stock"><Stock /></M>} />
         <Route path="bom-excel" element={<M m="parts"><BomExcel /></M>} />
+        <Route path="documents" element={<M m="docs"><Documents /></M>} />
+        <Route path="documents/:id" element={<M m="docs"><DocEditor /></M>} />
         <Route path="scan" element={<S><Scan /></S>} />
         <Route path="q/*" element={<S><Scan /></S>} />
         <Route path="hr" element={<M m="hr"><Hr /></M>} />

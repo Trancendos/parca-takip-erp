@@ -813,5 +813,16 @@
 "Projenin onaylı BOM dosyası bulunamadı: {0}": "No approved BOM file found for the project: {0}",
 "En fazla {0} dosya yüklenebilir.": "At most {0} files can be uploaded.",
 "Desteklenmeyen dosya türü: {0}": "Unsupported file type: {0}",
-"BOM dosyası seçilmedi.": "No BOM file selected."
+"BOM dosyası seçilmedi.": "No BOM file selected.",
+"BOM'da bu montaj yok: {0}": "This assembly is not in the BOM: {0}",
+"Bilinmeyen görsel türü: {0}": "Unknown image type: {0}",
+"Bilinmeyen şablon: {0}": "Unknown template: {0}",
+"Bir dokümanda en fazla {0} görsel olabilir.": "A document can have at most {0} images.",
+"Doküman bulunamadı": "Document not found",
+"Dokümana proje bağlı değil; birim eklemek için önce bir proje seçin.": "No project is linked to the document; select a project first to add units.",
+"Dokümantasyon (doküman, balon, Word)": "Documentation (document, balloon, Word)",
+"Geçersiz balon listesi": "Invalid balloon list",
+"Görsel bulunamadı": "Image not found",
+"{0}: resim açılamadı": "{0}: image could not be opened",
+"{0}: yalnızca resim dosyası yüklenebilir (PNG, JPG, WEBP, BMP, TIFF)": "{0}: only image files can be uploaded (PNG, JPG, WEBP, BMP, TIFF)"
 }

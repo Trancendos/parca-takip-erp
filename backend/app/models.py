@@ -939,3 +939,40 @@ class PartQuantity(Base):
     used_qty: Mapped[float] = mapped_column(Float, default=0)
     updated_at: Mapped[datetime] = mapped_column(UtcDateTime, default=utcnow, onupdate=utcnow)
     updated_by: Mapped[str] = mapped_column(String(64), default="")
+
+
+class Document(Revisioned, Base):
+    """Dokümantasyon: a document written in the ERP (montaj dokümanı, bakım talimatı ...) and exported as .docx.
+    `meta` holds cover/header values, format and revisions; `content` = {"blocks": [...]}, see core/docgen/blocks.py."""
+    __tablename__ = "documents"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    project_id: Mapped[int | None] = mapped_column(ForeignKey("projects.id", ondelete="SET NULL"), nullable=True,
+                                                   index=True)
+    title: Mapped[str] = mapped_column(String(300), default="")
+    template: Mapped[str] = mapped_column(String(40), default="")
+    meta: Mapped[dict] = mapped_column(JSON, default=dict)
+    content: Mapped[dict] = mapped_column(JSON, default=dict)
+    created_by: Mapped[str] = mapped_column(String(64), default="")
+    created_at: Mapped[datetime] = mapped_column(UtcDateTime, default=utcnow)
+    updated_at: Mapped[datetime] = mapped_column(UtcDateTime, default=utcnow, onupdate=utcnow)
+
+    images: Mapped[list["DocImage"]] = relationship(cascade="all, delete-orphan", order_by="DocImage.id")
+
+
+class DocImage(Base):
+    """A picture of a document (macro export, photo, render). `balloons` = core/balloon/draw.py JSON; balloons
+    point at parts-table rows, so their labels follow the document."""
+    __tablename__ = "doc_images"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    document_id: Mapped[int] = mapped_column(ForeignKey("documents.id", ondelete="CASCADE"), index=True)
+    filename: Mapped[str] = mapped_column(String(300))
+    storage_path: Mapped[str] = mapped_column(String(500))
+    size: Mapped[int] = mapped_column(Integer, default=0)
+    width: Mapped[int] = mapped_column(Integer, default=0)
+    height: Mapped[int] = mapped_column(Integer, default=0)
+    part_no: Mapped[str] = mapped_column(String(200), default="")
+    kind: Mapped[str] = mapped_column(String(20), default="diger")   # iso | patlatma | yer | foto | cizim | diger
+    caption: Mapped[str] = mapped_column(String(500), default="")
+    balloons: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+    uploaded_by: Mapped[str] = mapped_column(String(64), default="")
+    uploaded_at: Mapped[datetime] = mapped_column(UtcDateTime, default=utcnow)

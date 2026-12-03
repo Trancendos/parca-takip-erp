@@ -22,6 +22,7 @@ MODULES: list[tuple[str, str, str]] = [
     ("drawings", "Teknik resimler", "Mühendislik"),
     ("control", "Kontrol listesi ve durum listesi", "Mühendislik"),
     ("assembly", "Montaj föyü ve hazırlık", "Üretim"),
+    ("docs", "Dokümantasyon (doküman, balon, Word)", "Mühendislik"),
     ("planning", "İhtiyaç ve maliyet", "Planlama"),
     ("purchasing", "Satın alma", "Planlama"),
     ("workorders", "İş emirleri", "Üretim"),
@@ -37,7 +38,7 @@ MODULES: list[tuple[str, str, str]] = [
 ]
 MODULE_KEYS = [m[0] for m in MODULES]
 
-_ENG = ("projects", "parts", "fasteners", "drawings", "control", "assembly")
+_ENG = ("projects", "parts", "fasteners", "drawings", "control", "assembly", "docs")
 _OPS = ("planning", "purchasing", "workorders", "stock", "hr", "attendance", "contacts", "sales", "finance")
 # Defaults follow the job: wages (hr), money (finance) and customer deals (sales) stay with the roles that
 # work on them. Every employee still sees their own personnel card (GET /hr/me) and their own shifts

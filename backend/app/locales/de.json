@@ -812,5 +812,16 @@
 "Projenin onaylı BOM dosyası bulunamadı: {0}": "Keine freigegebene Stücklistendatei für das Projekt gefunden: {0}",
 "En fazla {0} dosya yüklenebilir.": "Es können höchstens {0} Dateien hochgeladen werden.",
 "Desteklenmeyen dosya türü: {0}": "Nicht unterstützter Dateityp: {0}",
-"BOM dosyası seçilmedi.": "Keine Stücklistendatei ausgewählt."
+"BOM dosyası seçilmedi.": "Keine Stücklistendatei ausgewählt.",
+"BOM'da bu montaj yok: {0}": "Diese Baugruppe ist nicht in der BOM: {0}",
+"Bilinmeyen görsel türü: {0}": "Unbekannter Bildtyp: {0}",
+"Bilinmeyen şablon: {0}": "Unbekannte Vorlage: {0}",
+"Bir dokümanda en fazla {0} görsel olabilir.": "Ein Dokument kann höchstens {0} Bilder enthalten.",
+"Doküman bulunamadı": "Dokument nicht gefunden",
+"Dokümana proje bağlı değil; birim eklemek için önce bir proje seçin.": "Dem Dokument ist kein Projekt zugeordnet; wählen Sie zuerst ein Projekt, um Einheiten hinzuzufügen.",
+"Dokümantasyon (doküman, balon, Word)": "Dokumentation (Dokument, Ballon, Word)",
+"Geçersiz balon listesi": "Ungültige Ballonliste",
+"Görsel bulunamadı": "Bild nicht gefunden",
+"{0}: resim açılamadı": "{0}: Bild konnte nicht geöffnet werden",
+"{0}: yalnızca resim dosyası yüklenebilir (PNG, JPG, WEBP, BMP, TIFF)": "{0}: Es können nur Bilddateien hochgeladen werden (PNG, JPG, WEBP, BMP, TIFF)"
 }

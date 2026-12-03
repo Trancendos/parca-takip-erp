@@ -59,6 +59,10 @@ class Settings(BaseSettings):
     def chat_dir(self) -> Path:
         return self.data_dir / "chat"
 
+    @property
+    def doc_dir(self) -> Path:
+        return self.data_dir / "docs"
+
 
 @lru_cache
 def get_settings() -> Settings:
