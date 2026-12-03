@@ -1,0 +1,13 @@
+Dosya Adı	Reference Count	Malzeme	Ağırlık	Revizyon	TeminSekli
+A01_0090_0000.SLDASM	1				Montaj
+  DIN 912 M6 x 20 --- 20N.sldprt	16				
+  DIN 912 M3 x 12 --- 12N.sldprt	12				
+  Washer DIN 125 - A 3.2.sldprt	12				
+  DIN 912 M5 x 12 --- 12N.sldprt	8				
+  DIN 912 M10 x 35 --- 35N.sldprt	5				
+  Washer DIN 125 - A 10.5.sldprt	4				
+  DIN 912 M3 x 10 --- 10N.sldprt	28				
+  Washer DIN 125 - A 3.2.sldprt	56				
+  Hexagon Nut ISO 4032 - M3 - W - N.sldprt	56				
+  DIN 912 M3 x 12 --- 12N.sldprt	24				
+  DIN 912 M3 x 8 --- 8N.sldprt	4				

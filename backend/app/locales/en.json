@@ -806,5 +806,12 @@
 "☒ = sistemdeki durum. İmalat parçası: Üretildi / Üretimde / Üretilmedi – Hazır alım: Geldi / Siparişte / Gelmedi. Alt montajlar önce yapılır; adım sırasını takip et.": "☒ = status in the system. Made part: Made / In production / Not made – Bought part: Arrived / On order / Not arrived. Sub-assemblies come first; follow the step order.",
 "Bitince okutun": "Scan when finished",
 "Yer": "Where",
-"Seçime uyan parça yok": "No part matches the selection"
+"Seçime uyan parça yok": "No part matches the selection",
+"Başlık satırı bulunamadı (Dosya Adı sütunu yok).": "Header row not found (no file name column).",
+"BOM'da satır yok.": "The BOM has no rows.",
+"BOM okunamadı.": "The BOM could not be read.",
+"Projenin onaylı BOM dosyası bulunamadı: {0}": "No approved BOM file found for the project: {0}",
+"En fazla {0} dosya yüklenebilir.": "At most {0} files can be uploaded.",
+"Desteklenmeyen dosya türü: {0}": "Unsupported file type: {0}",
+"BOM dosyası seçilmedi.": "No BOM file selected."
 }

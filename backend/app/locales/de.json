@@ -805,5 +805,12 @@
 "☒ = sistemdeki durum. İmalat parçası: Üretildi / Üretimde / Üretilmedi – Hazır alım: Geldi / Siparişte / Gelmedi. Alt montajlar önce yapılır; adım sırasını takip et.": "☒ = Status im System. Fertigungsteil: Gefertigt / In Fertigung / Nicht gefertigt – Kaufteil: Eingetroffen / Bestellt / Nicht eingetroffen. Unterbaugruppen zuerst; Schrittfolge einhalten.",
 "Bitince okutun": "Nach Fertigstellung scannen",
 "Yer": "Ort",
-"Seçime uyan parça yok": "Kein Teil entspricht der Auswahl"
+"Seçime uyan parça yok": "Kein Teil entspricht der Auswahl",
+"Başlık satırı bulunamadı (Dosya Adı sütunu yok).": "Kopfzeile nicht gefunden (keine Spalte für den Dateinamen).",
+"BOM'da satır yok.": "Die Stückliste enthält keine Zeilen.",
+"BOM okunamadı.": "Die Stückliste konnte nicht gelesen werden.",
+"Projenin onaylı BOM dosyası bulunamadı: {0}": "Keine freigegebene Stücklistendatei für das Projekt gefunden: {0}",
+"En fazla {0} dosya yüklenebilir.": "Es können höchstens {0} Dateien hochgeladen werden.",
+"Desteklenmeyen dosya türü: {0}": "Nicht unterstützter Dateityp: {0}",
+"BOM dosyası seçilmedi.": "Keine Stücklistendatei ausgewählt."
 }

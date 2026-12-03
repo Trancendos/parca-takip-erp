@@ -19,6 +19,7 @@ a = Analysis(
         (str(ROOT / "frontend" / "dist"), "frontend_dist"),
         (str(BACKEND / "app" / "locales"), "app/locales"),
         (str(BACKEND / "app" / "assets"), "app/assets"),
+        (str(BACKEND / "app" / "core" / "bomxl" / "fasteners.json"), "app/core/bomxl"),
         (str(ROOT / "desktop" / "setup.html"), "."),
         # "Sunucuma kur" uploads the backend source and this script to a Linux server
         (str(ROOT / "desktop" / "server_install.sh"), "."),

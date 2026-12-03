@@ -570,6 +570,26 @@ div.chat-pick-row { cursor: default; }
   .tree-form { position: static; }
 }
 
+/* === BOM Excel === */
+.bx-drop { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 28px 16px; margin-bottom: 12px;
+  border: 2px dashed var(--border); text-align: center; cursor: pointer; transition: border-color .15s, background .15s; }
+.bx-drop:hover, .bx-drop.hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.bx-projects { align-items: center; gap: 8px; margin-bottom: 12px; }
+.bx-projects select { min-width: 260px; }
+.bx-scroll { overflow-x: auto; margin-top: 8px; }
+.bx-table { width: 100%; }
+.bx-table .num { text-align: right; white-space: nowrap; }
+.bx-warn-count { color: var(--warn, #b45309); font-weight: 600; }
+.bx-error { color: var(--danger, #b91c1c); margin: 6px 0; }
+.bx-warn-bom { margin-bottom: 10px; }
+.bx-warn-root { font-weight: 600; margin-bottom: 4px; }
+.bx-warn summary { cursor: pointer; padding: 2px 0; }
+.bx-warn ul { margin: 4px 0 8px 18px; padding: 0; columns: 2 280px; }
+.bx-no_temin summary { color: var(--warn); }
+.bx-no_washer summary { color: var(--accent); }
+.bx-maybe_fastener summary { color: var(--danger); }
+.bx-actions { align-items: center; gap: 12px; margin: 12px 0 24px; flex-wrap: wrap; }
+
 /* === Mobil (telefon) === */
 /* Below 800px the sidebar is an off-canvas menu (Layout navOpen), dialogs become bottom sheets and
    wide tables scroll sideways. The Android app pads the window itself; env() covers iPhone browsers. */

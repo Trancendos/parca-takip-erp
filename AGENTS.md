@@ -125,6 +125,14 @@ Read this file first. Do not re-scan the whole project.
   hidden tag columns and the `LABERP-ASSEMBLY:<id>` subject; `assembly_pdf.py` uses reportlab + pypdf with the DejaVu fonts in
   `app/assets/fonts/`. `app/api/assembly.py` serves `/projects/{id}/assembly/...`. Effective ready quantity is the larger of the
   stored quantity and the BOM total of a completed part. The desktop spec bundles `app/assets` and the reportlab submodules.
+- BOM → Excel (`app/core/bomxl/`, shared file-for-file with the Montaj Editor app): `model.py` parses SolidWorks BOMs (Level CSV or
+  indented TSV, csv/txt/xlsx, any encoding), multiplies quantities down the tree, matches fasteners by the regexes in
+  `fasteners.json` and merges same-size rows; `book.py` writes per assembly a "Bağlantı Elemanları" and a "Parça Listesi"
+  sheet (formula summaries, status lists that follow the temin şekli, colours, filters) and an optional merged fastener sheet.
+  `api/bomxl.py`: `POST /bom-excel/preview` and `/bom-excel/build` take files and/or `project_ids` (the approved BOM file);
+  the workbook goes through `gridexport._save`, so the download is `GET /export/grid/{id}`. The workbook stays Turkish like the
+  tracking workbook. Page `pages/BomExcel.tsx`, routes `/bom-excel` and `/p/:pid/bom-excel` (module parts). The desktop spec
+  bundles `fasteners.json`.
 - QR backs: `services/assembly_marks.py` holds the `/q/` codes (`P<project>-<part>`, `A<plan>-<part>`, `S<plan>-<item>-<step>`).
   `POST /scan/mark` is only a preview; `POST /scan/mark/apply` books. `assembly_scans` (migration 0015) stops a second read from adding
   a plan's quantity again, because an earlier plan may have taken the parts. `assembly_pdf.build` keeps fronts on odd pages with
